@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+
+# Database
+chroma_db/
+
+# Ollama data (Models are huge, should not be in git)
+ollama_data/
+
+# OS generated files
+.DS_Store
+Thumbs.db
